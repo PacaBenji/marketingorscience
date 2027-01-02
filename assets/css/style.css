@@ -3920,6 +3920,10 @@ figcaption {
   margin-top: var(--space-lg);
 }
 
+.expert-grid[hidden] {
+  display: none;
+}
+
 .expert-card {
   border: var(--border);
   padding: var(--space-md);
